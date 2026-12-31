@@ -28,7 +28,7 @@
 </p>
 <img height="200px" width="400" src="https://github-readme-stats-one-bice.vercel.app/api?username=prantikseal&count_private=true&theme=radical&show_icons=true" />
 
-<p align="left"> <a href="https://twitter.com/prantikseal" target="blank"><img src="https://img.shields.io/twitter/follow/prantikseal?logo=twitter&style=for-the-badge" alt="prantikseal" /></a> </p>
+<p align="left"> <a href="https://x.com/prantikseal" target="blank"><img src="https://img.shields.io/badge/-Follow_@prantikseal-0D1117?logo=x&style=for-the-badge" alt="Follow prantikseal on X" /></a> </p>
 
 <p align="left"> <a href="mailto:prantik0004@gmail.com" target="blank"><img src="https://img.shields.io/badge/-EMail/Contact-0D1117?logo=gmail&style=for-the-badge" alt="prantikseal" /></a> <a href="https://fueler.io/prantikseal" target="blank"><img src="https://img.shields.io/badge/-Proof_of_work-0D1117?logo=googlechrome&logoColor=A3E635&style=for-the-badge" alt="Portfolio on Fueler" /></a> </p>
 
